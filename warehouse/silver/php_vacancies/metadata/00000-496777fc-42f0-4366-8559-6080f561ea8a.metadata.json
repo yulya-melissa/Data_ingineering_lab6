@@ -1,0 +1,137 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "d57a8ac1-cc39-42c7-84bd-591b6479f694",
+  "location" : "/home/yulya/vk/lab5/php-lakehouse-iceberg/warehouse/silver/php_vacancies",
+  "last-sequence-number" : 0,
+  "last-updated-ms" : 1796838621059,
+  "last-column-id" : 19,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "vacancy_id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 2,
+      "name" : "name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "role",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "area",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "employer_name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "published_at",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 7,
+      "name" : "published_month",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "snapshot_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 9,
+      "name" : "salary_from",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 10,
+      "name" : "salary_to",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 11,
+      "name" : "currency",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "gross",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 13,
+      "name" : "salary_net",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 14,
+      "name" : "experience",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 15,
+      "name" : "schedule",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 16,
+      "name" : "employment",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 17,
+      "name" : "skills",
+      "required" : false,
+      "type" : {
+        "type" : "list",
+        "element-id" : 19,
+        "element" : "string",
+        "element-required" : false
+      }
+    }, {
+      "id" : 18,
+      "name" : "url",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ {
+      "name" : "published_at_month",
+      "transform" : "month",
+      "source-id" : 6,
+      "field-id" : 1000
+    } ]
+  } ],
+  "last-partition-id" : 1000,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "yulya",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : -1,
+  "refs" : { },
+  "snapshots" : [ ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ ],
+  "metadata-log" : [ ]
+}

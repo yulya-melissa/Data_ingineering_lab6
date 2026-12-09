@@ -1,0 +1,24 @@
+[project]
+name = "php-lakehouse-iceberg"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Yuliya Kapustina", email = "yulya.melissa@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "nbconvert>=7.17.2",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyiceberg[sql-sqlite]>=0.12.0",
+    "pyspark==3.5.3",
+]
+
+[project.scripts]
+php-lakehouse-iceberg = "php_lakehouse_iceberg:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"

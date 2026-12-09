@@ -1,0 +1,112 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "1c9db6bb-5955-4530-8f11-7462c08a003a",
+  "location" : "/home/yulya/vk/lab5/php-lakehouse-iceberg/warehouse/gold/skill_salary_stats",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796838625752,
+  "last-column-id" : 8,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "stack_size",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "skill_1",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "skill_2",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "skill_3",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "skills_combo",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "vacancy_count",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 7,
+      "name" : "median_salary",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 8,
+      "name" : "min_vacancies_threshold",
+      "required" : false,
+      "type" : "int"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "yulya",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 150048652833542216,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 150048652833542216,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 150048652833542216,
+    "timestamp-ms" : 1796838625752,
+    "summary" : {
+      "operation" : "overwrite",
+      "spark.app.id" : "local-1796838536006",
+      "added-data-files" : "13",
+      "added-records" : "3616",
+      "added-files-size" : "106435",
+      "changed-partition-count" : "1",
+      "total-records" : "3616",
+      "total-files-size" : "106435",
+      "total-data-files" : "13",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796838536006",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.7.1 (commit 4a432839233f2343a9eae8255532f911f06358ef)"
+    },
+    "manifest-list" : "/home/yulya/vk/lab5/php-lakehouse-iceberg/warehouse/gold/skill_salary_stats/metadata/snap-150048652833542216-1-8d37095f-96f5-44b1-a5e5-5e22218da69f.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796838625752,
+    "snapshot-id" : 150048652833542216
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1796838623418,
+    "metadata-file" : "/home/yulya/vk/lab5/php-lakehouse-iceberg/warehouse/gold/skill_salary_stats/metadata/00000-846f780f-0c55-484a-a264-bfb73460fbde.metadata.json"
+  } ]
+}

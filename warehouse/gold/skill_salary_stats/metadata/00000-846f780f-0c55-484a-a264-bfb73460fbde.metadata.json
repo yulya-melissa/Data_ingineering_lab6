@@ -1,0 +1,77 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "1c9db6bb-5955-4530-8f11-7462c08a003a",
+  "location" : "/home/yulya/vk/lab5/php-lakehouse-iceberg/warehouse/gold/skill_salary_stats",
+  "last-sequence-number" : 0,
+  "last-updated-ms" : 1796838623418,
+  "last-column-id" : 8,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "stack_size",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "skill_1",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "skill_2",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "skill_3",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "skills_combo",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "vacancy_count",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 7,
+      "name" : "median_salary",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 8,
+      "name" : "min_vacancies_threshold",
+      "required" : false,
+      "type" : "int"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "yulya",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : -1,
+  "refs" : { },
+  "snapshots" : [ ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ ],
+  "metadata-log" : [ ]
+}
